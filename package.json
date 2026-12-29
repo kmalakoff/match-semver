@@ -43,7 +43,7 @@
     "version": "tsds version"
   },
   "dependencies": {
-    "semver": "5.7.2"
+    "semver": "5.7.3"
   },
   "devDependencies": {
     "@types/mocha": "*",
